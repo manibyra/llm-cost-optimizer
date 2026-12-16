@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build files
+.next/
+out/
+build/
+next-env.d.ts
+*.tsbuildinfo
+
+# Environment files and API keys
+.env
+.env.*
+.env.example
+
+# Local database files
+.local-leads.json
+.local-reports.json
+
+# Testing
+coverage/
+
+# Deployment
+.vercel/
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,3 @@
+import type {Metadata} from 'next';import SharedReport from './shared-report';
+export async function generateMetadata({params}:{params:Promise<{id:string}>}):Promise<Metadata>{const {id}=await params;return {title:'LLM Cost Report | Meterline',description:'A shareable LLM API cost optimization report.',openGraph:{title:'LLM Cost Optimizer report',description:'See the monthly spend and potential savings in this public report.',images:[`/report/${id}/opengraph-image`]},twitter:{card:'summary_large_image',title:'LLM Cost Optimizer report',description:'See potential savings in this public report.'}}}
+export default async function Page({params}:{params:Promise<{id:string}>}){const {id}=await params;return <SharedReport id={id}/>}
