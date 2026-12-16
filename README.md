@@ -13,14 +13,6 @@ A free cost-optimization workspace for engineering teams: describe one or more L
 - Per-IP throttling and a daily AI budget reservation (Supabase RPC in production; process-local fallback for local development).
 - Responsive accessible form controls, persistent browser form state, CI workflow, and automated tests.
 
-## Screenshots and demo
-
-- Screenshot 1 — landing page and workload form: `docs/screenshots/landing.png` (capture after running locally).
-- Screenshot 2 — optimization results and savings chart: `docs/screenshots/results.png` (capture with a sample workload).
-- Screenshot 3 — shareable public report: `docs/screenshots/share-report.png` (capture after saving a report).
-- Demo video: TODO — add an unlisted walkthrough URL after recording the working deployed application.
-
-Do not submit placeholder screenshots or a fabricated demo link. Add three real screenshots and a real demo video before submitting the assignment.
 
 ## Quick start
 
